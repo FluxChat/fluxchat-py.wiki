@@ -3,6 +3,7 @@ This page covers everything you need to get the FluxChat Python client running.
 ## Dependencies
 
 - Python 3
+- [venv](https://docs.python.org/3/library/venv.html)
 
 ## Quick Start
 
