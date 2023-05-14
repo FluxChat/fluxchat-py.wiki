@@ -10,6 +10,8 @@ For all variables, it is possible to use completely different values. For instan
 |---|---|---|
 | `FLUXCHAT_CONFIG` | Setup | Path to the configuration file. |
 
+TODO
+
 ## In detail
 
 ### `FLUXCHAT_CONFIG` variable
@@ -21,3 +23,5 @@ For all variables, it is possible to use completely different values. For instan
 | Default | `./var/config1.json` |
 
 Path to the configuration file. The number (`1`) means that there could be more than only one client running at the same time. So each client can have its own configuration file.
+
+TODO

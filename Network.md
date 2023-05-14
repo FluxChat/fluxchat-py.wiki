@@ -2,7 +2,7 @@ This page covers everything you need to know about network protocol used in all 
 
 ## Introduction
 
-TCP, TLS, FluxChat Protocol (Groups, Commands per Group)
+TODO: TCP, TLS, FluxChat Protocol (Groups, Commands per Group)
 
 ## Groups
 
@@ -11,3 +11,5 @@ TCP, TLS, FluxChat Protocol (Groups, Commands per Group)
 | Group | Command | Name | Description
 |---|---|---|---|
 | 0 | 0 | OK | Ok |
+
+TODO

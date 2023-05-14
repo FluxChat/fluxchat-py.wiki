@@ -40,9 +40,9 @@ For the setup we assume that FluxChat is running on a personal Computer in a Loc
 There are several Environment Variables to get different behaviours. For example, to setup another node, you can use environment variables in combination with `./bin/setup.sh`.
 
 ```bash
-export FLUXCHAT_CONFIG=var/config2.json
+export FLUXCHAT_CONFIG=./var/config2.json
 export FLUXCHAT_PORT=25002
-export FLUXCHAT_DATA_DIR=var/data2
+export FLUXCHAT_DATA_DIR=./var/data2
 export FLUXCHAT_IPC_PORT=26002
 ./bin/setup.sh
 ```
@@ -56,3 +56,5 @@ Let's assume that you are currently located at `/path/to/your/home` and have use
 | Path | Type | Description |
 |---|---|---|
 | `bin` | Directory | Where the basic scripts live. |
+
+TODO
