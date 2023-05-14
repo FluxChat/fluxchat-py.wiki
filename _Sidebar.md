@@ -1,5 +1,7 @@
+- [[Home]]
 - [[Get Started]]
 - [[Configuration]]
 - [[Environment Variables]]
 - [[Network]]
 - [[External Documentation]]
+- [TypeScript client wiki](https://github.com/FluxChat/fluxchat-ts/wiki)
