@@ -18,7 +18,7 @@ cd fluxchat-py
 
 ## Installation
 
-The setup process for FluxChat involves installing the required Python dependencies and generating the necessary configuration files.
+The setup process for FluxChat involves installing the required Python dependencies and generating the necessary configuration files. We assume you already installed [Python](https://www.python.org/).
 
 To start the setup process, run
 
