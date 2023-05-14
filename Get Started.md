@@ -8,6 +8,8 @@ This page covers everything you need to get the FluxChat Python client running.
 
 For a detailed installation process see below, 'Installation' section.
 
+Run this in your favourite shell, Bash.
+
 ```bash
 git clone https://github.com/FluxChat/fluxchat-py.git
 cd fluxchat-py
@@ -41,3 +43,13 @@ export FLUXCHAT_DATA_DIR=var/data2
 export FLUXCHAT_IPC_PORT=26002
 ./bin/setup.sh
 ```
+
+## Files and Directory paths
+
+This section describes the directory and file structure paths used in this documenation.
+
+So we assume you where at `/path/to/your/home` and run `git clone ...`, the documentation, all paths, are relative to `/path/to/your/home/fluxchat-py`.
+
+| Path | Type | Description |
+|---|---|---|
+| `bin` | Directory | Where the basic scripts live. |
