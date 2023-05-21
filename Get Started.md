@@ -5,6 +5,18 @@ This page covers everything you need to get the FluxChat Python client running.
 - Python 3
 - [venv](https://docs.python.org/3/library/venv.html)
 
+### Install Dependencies on Debian 11
+
+```bash
+apt-get install -y python3 python3-pip python3-virtualenv
+```
+
+### Install Dependencies on macOS via Homebrew
+
+```bash
+TODO
+```
+
 ## Quick Start
 
 For a detailed installation process see below, 'Installation' section.
@@ -16,6 +28,8 @@ git clone https://github.com/FluxChat/fluxchat-py.git
 cd fluxchat-py
 ./bin/setup.sh
 ```
+
+
 
 ## Installation
 
