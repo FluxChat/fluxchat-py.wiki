@@ -1,0 +1,13 @@
+@startuml
+
+participant "Client A" as ClientA
+participant "Client B" as ClientB
+
+ClientA -> ClientB : TCP Connect
+ClientA -> ClientB : Send CHALLENGE command
+ClientA <- ClientB : Send CHALLENGE command
+ClientA -> ClientB : Send ID command
+ClientA <- ClientB : Send ID command
+
+
+@enduml
