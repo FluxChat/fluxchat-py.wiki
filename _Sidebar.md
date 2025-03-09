@@ -4,4 +4,5 @@
 - [[Environment Variables]]
 - [[Network]]
 - [[External Documentation]]
+- [[Known Problems]]
 - [TypeScript client wiki](https://github.com/FluxChat/fluxchat-ts/wiki)

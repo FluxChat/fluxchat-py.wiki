@@ -13,3 +13,4 @@ FluxChat used TLS to encrypt traffic between single nodes. Kademlia algo is used
 - [[Environment Variables]]
 - [[Network]] - Network Protocol
 - [[External Documentation]] - List of links to external resources
+- [[Known Problems]] - List of known problems and solutions
